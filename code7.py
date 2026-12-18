@@ -1,0 +1,11 @@
+mark=[33,45,67,89,90,60,98,70]
+print(mark)
+print(mark[0])
+mark[0]=100
+print(mark)
+mark.append(200)
+print(mark)
+mark.insert(2,300)
+print(mark)
+mark.sort()
+print(mark)
