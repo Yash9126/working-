@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>YouTube Idea Generator</title>
+  <style>
+body {
+  background: #10131a;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+input {
+  padding: 12px;
+  width: 300px;
+  border-radius: 10px;
+  border: none;
+}
+button {
+  padding: 12px 20px;
+  background: #ff4d5e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+#result {
+  margin-top: 30px;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+  <h1>What video are you making?</h1>
+
+  <input id="topic" placeholder="Video topic likho">
+  <button id="generate">Generate my video pack</button>
+
+  <div id="result"></div>
+  <script>
+document.getElementById("generate").onclick = function () {
+  const topic = document.getElementById("topic").value;
+
+  const titles = [
+    topic + " Ki 5 Galtiyan Jo Sab Karte Hain",
+    topic + " — Ek Video, Poori Kahani",
+    "Maine " + topic + " Try Kiya — Result Shocking Tha"
+  ];
+
+  document.getElementById("result").innerHTML =
+    "<h2>Pick your title</h2>" +
+    "<p>1. " + titles[0] + "</p>" +
+    "<p>2. " + titles[1] + "</p>" +
+    "<p>3. " + titles[2] + "</p>" + "<h2>Hook</h2>" +
+    "<p>90% log " + topic + " me ek hi galti karte hain...</p>" +
+    "<h2>7-Day Plan</h2>" +
+    "<p>Day 1: Script likho</p>" +
+    "<p>Day 2: Examples taiyaar karo</p>" +
+    "<p>Day 3: Video shoot karo</p>" +
+    "<p>Day 4: Edit karo</p>" +
+    "<p>Day 5: Thumbnail banao</p>" +
+    "<p>Day 6: Title aur description final karo</p>" +
+    "<p>Day 7: Upload karo 🚀</p>"
+};
+</script>
+</body>
+</html>
