@@ -41,4 +41,4 @@ states = ["mp", "up", "cg", "pb"]
 print_len(states)
 print_list(states)
 print()
-converter(896)
+converter(100)
