@@ -9,7 +9,7 @@ class student:
         self.age = age
 
 
-s1 = student("yash", 20)
+s1 = student("yash", 20)    
 print(s1.name)
 print(s1.age)
 s2 = student("priyanshu", 18)

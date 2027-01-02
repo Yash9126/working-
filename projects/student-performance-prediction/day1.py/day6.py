@@ -16,7 +16,7 @@ file_path = (
     / "student-mat.csv"
 )
 
-data = pd.read_csv(file_path, sep=";")
+data = pd.read_csv(py, sep=";")
 
 # Select input features
 features = [
